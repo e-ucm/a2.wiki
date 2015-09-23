@@ -9,7 +9,7 @@ After forking the repository you must execute the following command:
 `npm install && npm run fast-setup`.
 
 This will generate the necessary configuration files for running and testing the module.
-In order to check if everything works properly you must have [MongoDB](https://www.mongodb.org/) and [Redis](http://redis.io/) daemons running and only then run `npm test`. If all tests are passed you can launch the service with `npm start` and chech out `http://localhost:3000`. 
+In order to check if everything works properly you must have [MongoDB](https://www.mongodb.org/) and [Redis](http://redis.io/) daemons running and only then run `npm test`. If all tests are passed you can launch the service with `npm start` and check out `http://localhost:3000`. 
 
 `npm run fast-setup` should have created an administrator with the `root/root` credentials that you can use to log into the system.
 
@@ -17,7 +17,7 @@ In order to check if everything works properly you must have [MongoDB](https://w
 
 If you modify a public API, or add a new one, make sure to correctly document these changes with the [APIDOCJS](http://apidocjs.com/) format, this will automatically generate the [API documentation](https://github.com/e-ucm/a2/tree/gh-pages) when the pull request is merged and will be available [here](http://e-ucm.github.io/a2/).
 
-Don't forget to add the proper tests to the recent changes and additions. Our tests are located in the [tests](https://github.com/e-ucm/a2/tree/master/test) folder and are executed using [mocha](https://mochajs.org/) and [shouldjs](http://shouldjs.github.io/).
+Don't forget to add the proper tests to the recent changes and additions. Our tests are located in [/tests](https://github.com/e-ucm/a2/tree/master/test) folder and are executed using [mocha](https://mochajs.org/) and [shouldjs](http://shouldjs.github.io/).
 
 Keep in mind that a2 is lincesed under the [Apache 2.0 license](http://en.wikipedia.org/wiki/Apache_License) before you decide to do code contributions.
 
