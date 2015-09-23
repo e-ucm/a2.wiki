@@ -25,7 +25,7 @@ Every protected route must have an Oauth 2.0 Authorization header with the [JWT 
 
 #### NodeJS ####
 
-Used as the base technology of this module. Go to its [download](https://nodejs.org/en/download/) page and follow the steps described there. This should have installed also the [Node Package Manager (npm)](https://www.npmjs.com/) needed to confinue with the next steps.
+Used as the base technology of this module. Go to its [download](https://nodejs.org/en/download/) page and follow the steps described there. This should have installed also the [Node Package Manager (npm)](https://www.npmjs.com/) needed to continue with the next steps.
 
 
 ### Deployment commands ###
@@ -40,7 +40,7 @@ Take a look at the [available scripts](https://github.com/e-ucm/a2/blob/master/p
 
 `npm install` 
 
-Will automatically download and install all the aditional dependencies required by this module so that we can run it correctly.
+Will automatically download and install all the aditional [dependencies](https://github.com/e-ucm/a2/blob/master/package.json#L22) required by this module so that we can run it correctly.
 
 #### Setup ####
 
@@ -48,12 +48,12 @@ Will automatically download and install all the aditional dependencies required 
 
 `fast-setup` will do several things:
 
-1. Create `config.js` and `config-test.js` with this [default values](https://github.com/e-ucm/a2/blob/master/config-values.js). These files are required for launching and running tests, more info. can be found [here](https://github.com/e-ucm/a2/blob/master/config-values.js#L3).
+1. Create `config.js` and `config-test.js` files with this [default values](https://github.com/e-ucm/a2/blob/master/config-values.js). These files are required for launching and running tests, more info. can be found [here](https://github.com/e-ucm/a2/blob/master/config-values.js#L3).
 2. Register a `root` user in the database with the `admin` role. This is necessary because we need to have at least one `admin` in our database for a correct usage.
 
 You may also be interested into `npm run setup` for a CLI interactive step by step configuration of the default values. Note that this script will also clean the whole users database before fininshing.
 
-If you are interested into a more advanced configuration process, you can manually create two files `(config.js` and `config-test.js`) with the following [content](https://github.com/e-ucm/a2/blob/master/config-example.js). Do this only if you know what you are configuring since this can create conflicts between the values of the two files, which will result into strange behaviors when launching the application or running the tests.
+If you are interested in a more advanced configuration process, you can manually create two files (`config.js` and `config-test.js`) with the following [content](https://github.com/e-ucm/a2/blob/master/config-example.js). Do this only if you know what you are configuring since this can create conflicts between the values of the two files, which will result into strange behaviors when launching the application or running the tests.
 
 #### Test ####
 
@@ -68,3 +68,5 @@ If you want to [contribute](https://github.com/e-ucm/a2/wiki/Contributing) with 
 `npm start`
 
 Starts the service, check it out at http://localhost:3000/. You can log in as `root/root` and create new roles, edit registered user profiles, assing roles to users and create new applications (XXX explain what roles and applications are).
+
+Congratulations, you've finished deploying a2 module!
