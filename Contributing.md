@@ -13,6 +13,8 @@ In order to check if everything works properly you must have [MongoDB](https://w
 
 `npm run fast-setup` should have created an administrator with the `root/root` credentials that you can use to log into the system.
 
+You should take a look at a more detailed [deployment guide](https://github.com/e-ucm/a2/wiki/Deployment).
+
 ### API Changes & Additions ###
 
 If you modify a public API, or add a new one, make sure to correctly document these changes with the [APIDOCJS](http://apidocjs.com/) format, this will automatically generate the [API documentation](https://github.com/e-ucm/a2/tree/gh-pages) when the pull request is merged and will be available [here](http://e-ucm.github.io/a2/).
