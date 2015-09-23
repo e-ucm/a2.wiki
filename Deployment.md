@@ -67,6 +67,6 @@ If you want to [contribute](https://github.com/e-ucm/a2/wiki/Contributing) with 
 
 `npm start`
 
-Starts the service, check it out at http://localhost:3000/. You can log in as `root/root` and create new roles, edit registered user profiles, assing roles to users and create new applications (XXX explain what roles and applications are).
+Starts the service, check it out at http://localhost:3000/ (default address). You can log in as `root/root` and create new roles, edit registered user profiles, assing roles to users and create new applications (XXX explain what roles and applications are).
 
 Congratulations, you've finished deploying a2 module!
