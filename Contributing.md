@@ -48,6 +48,6 @@ If you create a new JavaScript file, please add at least some documentation that
 
 Pull requests for the master repository will be checked by at least one core contributor before inclusion. We may reject your pull requests to master if we do not deem them to be ready or fitting. Please don't take offense in that case. We need to make sure things stay somewhat sane and stable.
 
-a2 uses a forked public project methodology. [Here is a concise tutorial](https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project#Forked-Public-Project) to help you get aquainted with the relevant Git commands for this project type. 
+a2 uses a forked public project methodology. [Here is a concise tutorial](https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project#Forked-Public-Project) to help you get acquainted with the relevant Git commands for this project type. 
 
 Before you leave check out this [Programming Best Practices Quotes](https://github.com/thomasdavis/best-practices) for developers from around the web.
