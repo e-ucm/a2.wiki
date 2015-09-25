@@ -9,9 +9,11 @@ After forking the repository you must execute the following command:
 `npm install && npm run fast-setup`.
 
 This will generate the necessary configuration files for running and testing the module.
-In order to check if everything works properly you must have [MongoDB](https://www.mongodb.org/) and [Redis](http://redis.io/) daemons running and only then run `npm test`. If all tests are passed you can launch the service with `npm start` and check out `http://localhost:3000`. 
+In order to check if everything works properly you must have [MongoDB](https://www.mongodb.org/) and [Redis](http://redis.io/) daemons running and only then run `npm test`. If all tests are passed you can launch the service with `npm start` and check out `http://localhost:3000` (3000 is the port by default). 
 
-`npm run fast-setup` should have created an administrator with the `root/root` credentials that you can use to log into the system.
+`npm run fast-setup` should have created an administrator with the `root/root`credentials (by default) that you can use to log into the system.
+
+The default values can be changed in the fast-setup.
 
 You should take a look at a more detailed [deployment guide](https://github.com/e-ucm/a2/wiki/Deployment).
 
