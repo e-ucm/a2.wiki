@@ -35,7 +35,7 @@ We mostly follow the usual [Node Java Script Style](https://github.com/felixge/n
 
 A few things we'd rather not like to see:
 
-  * underscores in any kind of identifier
+  * Underscores in any kind of identifier
   * [Hungarian notation](http://en.wikipedia.org/wiki/Hungarian_notation)
   * Prefixes for fields or arguments
   * Curly braces on new lines
