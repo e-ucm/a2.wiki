@@ -51,7 +51,7 @@ Will automatically download and install all the aditional [dependencies](https:/
 1. Create `config.js` and `config-test.js` files with this [default values](https://github.com/e-ucm/a2/blob/master/config-values.js). These files are required for launching and running tests, more info. can be found [here](https://github.com/e-ucm/a2/blob/master/config-values.js#L3).
 2. Register a `root` user in the database with the `admin` role. This is necessary because we need to have at least one `admin` in our database for a correct usage.
 
-You may also be interested into `npm run setup` for a CLI interactive step by step configuration of the default values. Note that this script will also clean the whole users database before fininshing.
+You may also be interested into `npm run setup` for a CLI interactive step by step configuration of the default values. Note that this script will also clean the whole users database before finishing.
 
 If you are interested in a more advanced configuration process, you can manually create two files (`config.js` and `config-test.js`) with the following [content](https://github.com/e-ucm/a2/blob/master/config-example.js). Do this only if you know what you are configuring since this can create conflicts between the values of the two files, which will result into strange behaviors when launching the application or running the tests.
 
@@ -61,12 +61,12 @@ If you are interested in a more advanced configuration process, you can manually
 
 It's a good practice to run this command before deploying the service. If every test has passed successfully you can follow with the next step (starting).
 
-If you want to [contribute](https://github.com/e-ucm/a2/wiki/Contributing) with pull requests you should always run this command prior to creating the pull request to assure that your changes haven't broken any tests. [Travis](https://travis-ci.org/e-ucm/a2) will automatically do this for you when the pull request is created. If the tests aren't passed successfully the pull request will not be considered ready and won't be accepted.
+If you want to [contribute](https://github.com/e-ucm/a2/wiki/Contributing) with pull requests you should always run this command prior to creating the pull request to assure that your changes haven't broken any tests. [Travis](https://travis-ci.org/e-ucm/a2) will automatically do this for you when the pull request is created. If the tests are not passed successfully the pull request will not be considered ready and won't be accepted.
 
 #### Start ####
 
 `npm start`
 
-Starts the service, check it out at http://localhost:3000/ (default address). You can log in as `root/root` and create new roles, edit registered user profiles, assing roles to users and create new applications (XXX explain what roles and applications are).
+Starts the service, check it out at http://localhost:3000/ (default address). You can log in as `root/root` and create new roles, edit registered user profiles, assign roles to users and create new applications.
 
 Congratulations, you've finished deploying a2 module!
