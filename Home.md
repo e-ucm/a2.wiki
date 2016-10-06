@@ -1,6 +1,5 @@
 Welcome to the a2 wiki!
 
+* [A2 Overview](https://github.com/e-ucm/rage-analytics/wiki/A2-Overview)
 * [[Contributing]]
 * [[Deployment]]
-
-More information can be found at the [Rage-analytics wiki](https://github.com/e-ucm/rage-analytics/wiki/A2-Overview).
