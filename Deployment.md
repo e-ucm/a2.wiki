@@ -42,9 +42,18 @@ Take a look at the [available scripts](https://github.com/e-ucm/a2/blob/master/p
 
 Will automatically download and install all the aditional [dependencies](https://github.com/e-ucm/a2/blob/master/package.json#L22) required by this module so that we can run it correctly.
 
+Bower is also required. To install:
+
+`npm install -g bower`
+
+`bower install`
+
 #### Setup ####
 
+- Linux
 `npm run fast-setup`
+- Windows
+`npm run fast-setup-win`
 
 `fast-setup` will do several things:
 
@@ -57,7 +66,10 @@ If you are interested in a more advanced configuration process, you can manually
 
 #### Test ####
 
+- Linux
 `npm test`
+- Windows
+`npm run test-win`
 
 It's a good practice to run this command before deploying the service. If every test has passed successfully you can follow with the next step (starting).
 
